@@ -111,22 +111,12 @@ export default function InversionesTRXLanding() {
                 <img 
                   src={logo} 
                   alt="Inversiones TRX"
-                  className="h-16 md:h-24 w-auto"
+                  className="h-20 md:h-28"
                 />
-      
-                <div>
-                  <p className="text-xl font-medium tracking-tight text-slate-900">
-                    INVERSIONES TRX C.A
-                  </p>
-      
-                  <p className="text-xs font-medium text-slate-500">
-                    Climatización profesional para oficinas y comercios
-                  </p>
-                </div>
       
               </a>
 
-                <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-700">
+                <nav className="hidden md:flex items-center gap-14 text-xl font-medium text-slate-700">
                     <a href="#servicios">Servicios</a>
                     <a href="#planes">Planes</a>
                     <a href="#sectores">Sectores</a>
@@ -254,7 +244,7 @@ export default function InversionesTRXLanding() {
         </section>
 
         {/* SERVICIOS */}
-        <section id="servicios" className="w-full px-10 py-20">
+        <section id="servicios" className="w-full px-10 py-20 scroll-mt-20">
           <div className="max-w-2xl">
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-cyan-700">Servicios</p>
             <h2 className="mt-3 text-3xl md:text-4xl font-bold tracking-tight">Atención técnica integral en climatización</h2>
@@ -322,7 +312,7 @@ export default function InversionesTRXLanding() {
           </div>
         </section>
         {/* SECTORES */}
-        <section id="sectores" className="w-full px-10 py-20 grid lg:grid-cols-2 gap-10 items-start">
+        <section id="sectores" className="w-full px-10 py-20 scroll-mt-20 grid lg:grid-cols-2 gap-10 items-start">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-cyan-700">Sectores atendidos</p>
             <h2 className="mt-3 text-3xl md:text-4xl font-bold tracking-tight">Servicios adaptados a cada operación</h2>
@@ -435,7 +425,7 @@ export default function InversionesTRXLanding() {
           </div>
         </section>
         {/* CONTACTO */}
-        <section id="contacto" className="w-full px-10 py-20">
+        <section id="contacto" className="w-full px-10 py-20 scroll-mt-20">
           <div className="rounded-[2rem] border border-slate-200 bg-gradient-to-br from-cyan-50 to-white p-8 md:p-12 shadow-sm">
             <div className="grid lg:grid-cols-2 gap-10">
               <div>
