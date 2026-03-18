@@ -22,6 +22,7 @@ export default function InversionesTRXLanding() {
     }, []);
 
     const [scrolled, setScrolled] = useState(false);
+    
 
     useEffect(() => {
         const handleScroll = () => {
@@ -131,19 +132,23 @@ export default function InversionesTRXLanding() {
                 </button>
 
              </div>
-          </header>
 
         {/* MENU MOVIL */}
-          {menuOpen && (
-            <div className="md:hidden bg-white border-b border-slate-200 px-6 pb-6 flex flex-col gap-4 text-lg">
-
-                <a href="#servicios" onClick={() => setMenuOpen(false)}>Servicios</a>
-                <a href="#planes" onClick={() => setMenuOpen(false)}>Planes</a>
-                <a href="#sectores" onClick={() => setMenuOpen(false)}>Sectores</a>
-                <a href="#contacto" onClick={() => setMenuOpen(false)}>Contacto</a>
-
-            </div>
-        )}
+        <div className={`md:hidden bg-white px-6 py-6 space-y-6 shadow-lg transition-all duration-300 ${menuOpen ? "block" : "hidden"}`}>
+            <a href="#servicios" onClick={() => setMenuOpen(false)} className="block text-lg">
+                Servicios
+            </a>
+            <a href="#planes" onClick={() => setMenuOpen(false)} className="block text-lg">
+                Planes
+            </a>
+            <a href="#sectores" onClick={() => setMenuOpen(false)} className="block text-lg">
+                Sectores
+            </a>
+            <a href="#contacto" onClick={() => setMenuOpen(false)} className="block text-lg">
+                Contacto
+            </a>
+        </div>
+        </header>
 
         {/* HERO */}
         <section className="relative overflow-hidden">
